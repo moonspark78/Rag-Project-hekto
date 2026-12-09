@@ -31,3 +31,4 @@ print(f"Indexed {len(chunks)} chunks \n")
 
 def retrieve(quetion, k=3):
     q = embed([quetion])[0]
+    scores = chunk_vectors @ q / (np.linalg.norm(chunk_vectors, axis=1) * np.linalg.norm(q))
