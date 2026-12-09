@@ -19,4 +19,7 @@ def ask_llm(prompt):
     })
     return r.json()["message"]["content"]
 
-print(embed("What is the capital of France?"))
+# print(embed("What is the capital of France?"))
+
+chunks = []
+for file in Path("docs").glob("*.md"):
