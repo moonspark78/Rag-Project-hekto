@@ -33,3 +33,6 @@ def retrieve(quetion, k=3):
     q = embed([quetion])[0]
     scores = chunk_vectors @ q / (np.linalg.norm(chunk_vectors, axis=1) * np.linalg.norm(q))
     return [chunks[i] for i in np.argsort(scores)[::-1][:k]]
+
+Context:
+{context}
