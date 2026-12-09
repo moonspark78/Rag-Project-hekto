@@ -26,7 +26,7 @@ for file in Path("docs").glob("*.md"):
     chunks += [p.strip() for p in file.read_text(encoding="utf-8").split("\n\n") if p.strip()]
     
     
-chuk_vectors = embed(chunks)
+chunk_vectors = embed(chunks)
 print(f"Indexed {len(chunks)} chunks \n")
 
 def retrieve(quetion, k=3):
