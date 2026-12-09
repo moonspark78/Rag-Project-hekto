@@ -28,3 +28,5 @@ for file in Path("docs").glob("*.md"):
     
 chuk_vectors = embed(chunks)
 print(f"Indexed {len(chunks)} chunks \n")
+
+def retrieve(quetion, k=3):
