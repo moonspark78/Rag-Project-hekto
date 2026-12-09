@@ -24,3 +24,7 @@ def ask_llm(prompt):
 chunks = []
 for file in Path("docs").glob("*.md"):
     chunks += [p.strip() for p in file.read_text(encoding="utf-8").split("\n\n") if p.strip()]
+    
+    
+chuk_vectors = embed(chunks)
+print(f"Indexed {len(chunks)} chunks \n")
