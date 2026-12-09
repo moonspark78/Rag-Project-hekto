@@ -30,3 +30,4 @@ chuk_vectors = embed(chunks)
 print(f"Indexed {len(chunks)} chunks \n")
 
 def retrieve(quetion, k=3):
+    q = embed([quetion])[0]
