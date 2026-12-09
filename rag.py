@@ -35,7 +35,9 @@ def retrieve(quetion, k=3):
     return [chunks[i] for i in np.argsort(scores)[::-1][:k]]
 
 
-
+while True:
+    question = input("Ask: ")
+    context = "\n\n".join(retrieve(question))
 
 
 
